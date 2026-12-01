@@ -3,11 +3,20 @@
 A web platform that digitises how people apply for national ID services. Applicants register, submit applications and track their status online, while administrators review, approve or reject them from a dashboard. *"Pata Kitambulisho"* is Swahili for *"get an ID"*.
 
 <!-- Add 2-3 screenshots here, e.g. the applicant dashboard and the admin dashboard.-->
-[Home Page](images/portfolio-09.jpg)
-[Citizen Signup](images/portfolio-10.jpg)
-[Two - Factor](images/portfolio-11.jpg)
-[Citizen Dashboard](images/portfolio-12.jpg)
-[Admin Dashboard](images/portfolio-02.jpg)
+![Home Page](images/portfolio-09.jpg)
+This is the home page.
+
+![Citizen Signup](images/portfolio-10.jpg)
+The citizen signup pag.
+
+![Two - Factor](images/portfolio-11.jpg)
+The two - factor otp page.
+
+![Citizen Dashboard](images/portfolio-12.jpg)
+How the citizen's dashboard looks like.
+
+![Admin Dashboard](images/portfolio-02.jpg)
+How the admin's dashboard looks like.
 
 
 ## Features
