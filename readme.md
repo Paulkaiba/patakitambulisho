@@ -2,10 +2,13 @@
 
 A web platform that digitises how people apply for national ID services. Applicants register, submit applications and track their status online, while administrators review, approve or reject them from a dashboard. *"Pata Kitambulisho"* is Swahili for *"get an ID"*.
 
-<!-- Add 2-3 screenshots here, e.g. the applicant dashboard and the admin dashboard.
-![Applicant dashboard](docs/screenshots/user-dashboard.png)
-![Admin dashboard](docs/screenshots/admin-dashboard.png)
--->
+<!-- Add 2-3 screenshots here, e.g. the applicant dashboard and the admin dashboard.-->
+[Home Page](images/portfolio-09.jpg)
+[Citizen Signup](images/portfolio-10.jpg)
+[Two - Factor](images/portfolio-11.jpg)
+[Citizen Dashboard](images/portfolio-12.jpg)
+[Admin Dashboard](images/portfolio-02.jpg)
+
 
 ## Features
 
@@ -64,7 +67,9 @@ assets/     Site styles, scripts and images
 
 ## Status
 
-Working prototype built as a learning project. Planned improvements:
+**Complete.** Applicants can register, verify with an email code, apply for the three ID services, pay and track their application, and administrators can review, report and publish notices. Built as a learning project.
+
+Possible improvements:
 - Use prepared statements for all database queries
 - Replace MD5 password hashing with `password_hash()`
 - Move configuration into environment variables
@@ -72,8 +77,8 @@ Working prototype built as a learning project. Planned improvements:
 
 ## Authors
 
-- **Paul Kaiba** — [GitHub](https://github.com/Paulkaiba)
-- **Gladys Njoki**
+- **Paul Kaiba** — design (from wireframes) and development · [GitHub](https://github.com/Paulkaiba)
+- **Gladys Njoki** — documentation
 
 ## License
 
